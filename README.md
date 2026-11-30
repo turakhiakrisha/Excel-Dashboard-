@@ -1,37 +1,40 @@
-# Excel Dashboard
-Beginner data analysis dashboard built in Excel — data cleaning, pivot tables, and visualizations.
+# E-Commerce Order Performance Dashboard
+
+Interactive Excel dashboard analyzing **891 cleaned e-commerce orders** across products, payment methods, order statuses, and referral channels.
 
 ## Overview
-An interactive E-commerce order performance dashboard built in Excel, 
-analyzing 891 cleaned orders across products, payment methods, order 
-status, and referral sources.
+Built to transform raw transactional data into an executive-ready reporting tool, surfacing revenue drivers, fulfillment bottlenecks, and customer purchasing behavior at a glance.
 
-## Tools Used
-- Microsoft Excel (PivotTables, Slicers, Sparklines, Charts)
-- Dataset: Online Store Orders
+## Tools & Dataset
+* **Tools:** Microsoft Excel (PivotTables, Connected Slicers, Sparklines, Dynamic Charts, KPI Cards)
+* **Dataset:** Online Store Orders (`1,200` raw records cleaned down to `891` valid orders)
 
 ## Process
-1. Data cleaning — removed duplicates and invalid rows (1200 → 891 rows)
-2. Analysis — PivotTables for revenue and order breakdowns by category
-3. Visualization — pie chart, bar charts, KPI cards with sparklines
-4. Interactivity — slicers connected across all charts for live filtering
+1. **Data Cleaning:** Removed duplicate entries, standardized inconsistent text/date formats, and filtered out invalid rows (`1,200 → 891` records).
+2. **Data Modeling & Analysis:** Constructed multiple PivotTables to break down revenue, order volume, and fulfillment rates by product, payment method, and referral source.
+3. **Dashboard Design:** Built executive KPI summary cards with trend sparklines alongside bar and pie charts for distribution analysis.
+4. **Interactivity:** Linked multi-select slicers across all PivotTables simultaneously for real-time cross-filtering.
 
 ## Dashboard Preview
-![Dashboard](screenshots/E-commerce%20Online%20orders%20dashboard%20screenshot.png)
+## Dashboard Preview
+![Dashboard](screenshots/Screenshot%20140238.png)
+
 
 ## Key Metrics
-- Total Revenue: $942,360.55
-- Total Orders: 891
-- Average Order Value: $1,057.64
-- Delivered Rate: 20.1%
+* **Total Revenue:** $942,360.55
+* **Total Orders:** 891
+* **Average Order Value (AOV):** $1,057.64
+* **Delivered Rate:** 20.1%
 
-## What I Learned
-Learned how to clean real-world messy data, build multiple connected 
-PivotTables, and design an interactive dashboard using slicers and 
-sparklines. Understanding how slicer report connections work was the 
-biggest troubleshooting challenge — each slicer must be explicitly 
-linked to every PivotTable it should control.
+## Key Insights & Recommendations
+* **Fulfillment Bottleneck:** Only **20.1%** of orders reached *Delivered* status across the dataset — auditing pending and cancelled order stages represents the largest immediate opportunity to recover revenue.
+* **High-Ticket Purchasing Behavior:** An Average Order Value of **$1,057.64** shows that total revenue relies heavily on high-value transactions rather than high unit volume, making retention of top-converting channels essential.
+* **Top-Performing Channel & Category:** *(Add 1 sentence here naming which referral source, product, or payment method generated the highest share of revenue on your dashboard.)*
+
+## Technical Takeaway
+Designing a multi-chart dashboard required ensuring every slicer was properly mapped via **Report Connections** so all PivotTables updated together without breaking layout alignment.
 
 ## Next Steps
-Planning to add an AI-assisted analysis layer (Copilot/ChatGPT) for 
-comparison once I have access to those tools.
+* Replicate this dataset analysis in **SQL** and **Python (Pandas)** to compare programmatic data cleaning against spreadsheet workflows.
+* Rebuild the dashboard in **Power BI** with automated DAX measures.
+

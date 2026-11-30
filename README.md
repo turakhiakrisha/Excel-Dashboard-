@@ -16,7 +16,7 @@ Built to transform raw transactional data into an executive-ready reporting tool
 4. **Interactivity:** Linked multi-select slicers across all PivotTables simultaneously for real-time cross-filtering.
 
 ## Dashboard Preview
-<img width="1108" height="684" alt="Screenshot 2026-11-30 140238" src="https://github.com/user-attachments/assets/e92091ae-0112-4e43-9fc2-992b93b7cbc7" />
+<img width="1108" height="684" alt="Screenshot 2026-11-30 140238" src="https://github.com" />
 
 ## Key Metrics
 * **Total Revenue:** $942,360.55
@@ -27,7 +27,7 @@ Built to transform raw transactional data into an executive-ready reporting tool
 ## Key Insights & Recommendations
 * **Fulfillment Bottleneck:** Only **20.1%** of orders reached *Delivered* status while **22%** were *Cancelled* and **19%** were *Returned* — auditing post-checkout fulfillment and return causes represents the largest opportunity to recover revenue.
 * **High-Ticket Purchasing Behavior:** An Average Order Value of **$1,057.64** shows that total revenue is driven by high-ticket electronics and office equipment rather than unit volume, making retention of top-converting channels essential.
-* **Top-Performing Drivers:** **Printers** (~$155K) led product revenue, **Credit Card** ($209,250.88) was the #1 payment method, and **Instagram** (~$210K+) generated the highest referral revenue — prioritizing ad spend on Instagram and ensuring smooth credit card checkout will maximize ROI.
+* **Top-Performing Drivers:** **Printers** (approx. $155K) led product revenue, **Credit Card** ($209,250.88) was the #1 payment method, and **Instagram** (approx. $210K+) generated the highest referral revenue — prioritizing ad spend on Instagram and ensuring smooth credit card checkout will maximize ROI.
 
 ## Technical Takeaway
 Designing a multi-chart dashboard required ensuring every slicer was properly mapped via **Report Connections** so all PivotTables updated together without breaking layout alignment.

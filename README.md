@@ -16,7 +16,8 @@ Built to transform raw transactional data into an executive-ready reporting tool
 4. **Interactivity:** Linked multi-select slicers across all PivotTables simultaneously for real-time cross-filtering.
 
 ## Dashboard Preview
-<img width="1108" height="684" alt="Screenshot 2026-11-30 140238" src="https://github.com" />
+<img width="1108" height="684" alt="Screenshot 2026-11-30 140238" src="https://github.com/user-attachments/assets/3d5fe5a8-751e-4838-afed-05e766396c67" />
+
 
 ## Key Metrics
 * **Total Revenue:** $942,360.55

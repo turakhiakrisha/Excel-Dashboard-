@@ -16,7 +16,8 @@ Built to transform raw transactional data into an executive-ready reporting tool
 4. **Interactivity:** Linked multi-select slicers across all PivotTables simultaneously for real-time cross-filtering.
 
 ## Dashboard Preview
-![Dashboard](screenshots/dashboard.png)
+<img width="1108" height="684" alt="Screenshot 2026-11-30 140238" src="https://github.com/user-attachments/assets/e92091ae-0112-4e43-9fc2-992b93b7cbc7" />
+
 
 
 
